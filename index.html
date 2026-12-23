@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ethan Persaud Portfolio</title>
+<meta name="claude:search" content="A personal portfolio and interactive resume focused on economics and Korean language and culture. Visitors can magnify a Joseon-era tiger painting, read its inscription, filter experience, switch between English and Korean, and copy citations. Styled like a hanging scroll on paper.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;900&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--fibre:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.04 .3' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .52 0 0 0 0 .4 0 0 0 0 .22 0 0 0 .34 -.11'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23f)'/%3E%3C/svg%3E");--paper:#f3ecdb;--card:#fbf7eb;--ink:#231f1a;--soft:#5b5345;--line:#d8caa9;--indigo:#2c4a6e;--safflower:#a3324a;--gardenia:#d99e26;--persimmon:#8f4a1f;--mugwort:#55663f;--gold:var(--persimmon);--seal:var(--safflower)}
+@media (prefers-color-scheme:dark){:root{--fibre:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.04 .3' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .52 0 0 0 0 .4 0 0 0 0 .22 0 0 0 .14 -.045'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23f)'/%3E%3C/svg%3E");--paper:#1a1714;--card:#24201a;--ink:#efe8d8;--soft:#b9ae97;--line:#494031;--indigo:#93b4dc;--safflower:#ea8a9b;--gardenia:#e9bb55;--persimmon:#dd9a68;--mugwort:#a9bd8a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper) var(--fibre);color:var(--ink);font:16px/1.65 'Noto Sans KR',system-ui,sans-serif}
+h1,h2,h3{font-family:'Noto Serif KR',Georgia,serif;line-height:1.2;margin:0 0 .5em}
+a{color:var(--seal)}button{font:inherit;color:inherit;cursor:pointer}
+.wrap{max-width:1060px;margin:auto;padding:0 20px}section{padding:72px 0;border-top:1px solid var(--line);scroll-margin-top:56px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+#focus,#projects,#contact{background:color-mix(in srgb,var(--tint) 11%,transparent)}
+#focus{--tint:var(--gardenia)}#projects{--tint:var(--indigo)}#contact{--tint:var(--safflower)}
+h2{display:flex;align-items:center;gap:12px}h2::before{content:'';width:14px;height:30px;flex:none;background:var(--tint,var(--mugwort))}
+#tiger{--tint:var(--persimmon)}#sources{--tint:var(--gardenia)}
+@media(max-width:760px){section{padding:44px 0}.wrap{padding-inline:16px}.btn{min-height:44px}header.wrap{padding-block:28px;gap:28px;grid-template-columns:minmax(0,1fr)}
+header .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.cards{grid-template-columns:minmax(0,1fr)!important}h2{font-size:1.35rem}summary{min-height:44px}#contact a{overflow-wrap:anywhere;display:inline-block;padding-block:10px}.line{padding:12px 14px}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:9;background:var(--paper);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;min-height:56px;flex-wrap:wrap;padding-block:8px}
+nav a{color:var(--soft);text-decoration:none;font-size:.9rem}nav a.on{color:var(--seal);font-weight:700}
+nav .brand{font:900 1.1rem 'Noto Serif KR',serif;color:var(--ink);margin-right:auto}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:4px;padding:6px 14px;font-size:.88rem}
+.btn:hover{border-color:var(--seal)}.btn[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+#bar{height:3px;background:var(--seal);width:0}
+.dyes{height:5px;background:linear-gradient(90deg,var(--indigo) 0 20%,var(--mugwort) 0 40%,var(--gardenia) 0 60%,var(--persimmon) 0 80%,var(--safflower) 0)}
+.links{display:flex;gap:18px}
+@media(max-width:760px){nav .wrap{gap:0 12px;padding-block:6px 0}nav .brand{display:flex;align-items:center;min-height:44px}.links{order:3;width:100%;overflow-x:auto;gap:0;justify-content:space-between;scrollbar-width:none}.links a{flex:1 0 auto;display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 3px;white-space:nowrap}nav .links a{font-size:.8rem}section{scroll-margin-top:104px!important}}
+</style>
+<nav><div class="wrap">
+<a class="brand" href="#top">Ethan Persaud</a>
+<div class="links"><a href="#focus" data-ko="관심 분야">Focus</a><a href="#tiger" data-ko="호랑이">The Tiger</a><a href="#projects" data-ko="프로젝트">Projects</a><a href="#experience" data-ko="경력">Experience</a><a href="#contact" data-ko="연락처">Contact</a></div>
+<button class="btn" id="lang" lang="ko">한국어</button>
+</div><div id="bar"></div><div class="dyes" aria-hidden="true"></div></nav>
+
+<style>
+header.wrap{padding-block:48px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding-block:56px}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);font-weight:900}
+h1{color:var(--indigo)}.stats div:nth-child(1) b{color:var(--safflower)}.stats div:nth-child(2) b{color:var(--mugwort)}.stats div:nth-child(3) b{color:var(--indigo)}
+header p>.btn{display:inline-flex;align-items:center}
+header p>.btn:first-child{background:var(--indigo);border-color:var(--indigo);color:var(--paper)}
+.eyebrow{color:var(--gold);font-weight:700;margin:0 0 8px}
+.stats{display:flex;gap:28px;margin-top:32px;flex-wrap:wrap}.stats b{display:block;font:900 2rem 'Noto Serif KR',serif;color:var(--seal);font-variant-numeric:tabular-nums}.stats b[data-n="800"]::after,.stats b[data-n="30"]::after{content:'+'}.stats span{font-size:.82rem;color:var(--soft)}
+.scroll{position:relative;margin:0 auto;max-width:400px;width:100%;cursor:crosshair;touch-action:pan-y}
+.scroll img{display:block;width:100%;height:auto;box-shadow:0 18px 40px #0004}
+#lens{position:absolute;width:170px;height:170px;border-radius:50%;border:3px solid var(--gold);box-shadow:0 8px 24px #0008;background-repeat:no-repeat;pointer-events:none;display:none}
+.cap{font-size:.76rem;color:var(--soft);text-align:center;margin:10px auto 0;max-width:400px}
+@media(max-width:760px){header.wrap{grid-template-columns:1fr}}
+</style>
+<header class="wrap" id="top">
+<div>
+<p class="eyebrow" data-ko="경제학 · 한국어 · 한국 역사">Economics · Korean language · Korean history</p>
+<h1 data-ko="이단 퍼사드">Ethan Persaud</h1>
+<p data-ko="조지워싱턴대학교 경제학 전공 학생입니다. 한국어와 한국 역사에 중점을 두고 있습니다. 2027년 12월 졸업 예정입니다.">Economics student at The George Washington University, focusing on Korea: its language and its history. Expected graduation December 2027.</p>
+<p><a class="btn" href="#projects" data-ko="프로젝트 보기">See my work</a> <a class="btn" href="#tiger" data-ko="호랑이 살펴보기">Meet the tiger</a></p>
+<div class="stats">
+<div><b data-n="800">800</b><span data-ko="명 · 이스포츠 커뮤니티">esports members led</span></div>
+<div><b data-n="30">30</b><span data-ko="개 · 연간 행사">events run per year</span></div>
+<div><b data-n="4">4</b><span data-ko="개 · 고려대학교 프로젝트">Korea University projects</span></div>
+</div>
+</div>
+<div>
+<div class="scroll" id="scroll"><img src="tiger.jpg" width="1298" height="2100" alt="Joseon-era painting of a tiger with an arched back and raised striped tail, with a Chinese-character inscription, on a gold mounting"><div id="lens"></div></div>
+<p class="touch"><button class="btn" id="mag" aria-pressed="false" data-ko="확대 켜기/끄기">Magnifier on/off</button></p>
+<p class="cap"><span class="mouse" data-ko="그림 위에서 움직여 확대해 보세요.">Move over the painting to magnify it.</span><span class="touch" data-ko="확대를 켠 후 그림을 손가락으로 움직여 보세요.">Turn on the magnifier, then drag on the painting.</span><br><i>용맹한 호랑이</i> (Fierce Tiger), Joseon dynasty. National Museum of Korea, M번 67. KOGL Type 1. <a href="#sources">Full citation</a></p>
+</div>
+</header>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px}
+.card h3{font-size:1.15rem}
+.card{border-top:5px solid var(--c,var(--persimmon))}.card:nth-child(1){--c:var(--indigo)}.card:nth-child(2){--c:var(--safflower)}.card:nth-child(3){--c:var(--mugwort)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chips span{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:.84rem}
+</style>
+<section id="focus"><div class="wrap">
+<h2 data-ko="관심 분야">Where economics meets Korea</h2>
+<div class="cards">
+<div class="card"><h3 data-ko="경제학">Economics</h3><p>B.A. candidate at GWU. Coursework:</p><div class="chips"><span>Econometrics</span><span>Microeconomics</span><span>Macroeconomics</span><span>Economics of the PRC</span><span>Economics of Outer Space</span></div></div>
+<div class="card"><h3 data-ko="한국어">Korean language</h3><p>Intermediate Korean. Prepared and delivered a group presentation in Korean at Korea University.</p></div>
+<div class="card"><h3 data-ko="한국 역사와 문화">Korean history &amp; culture</h3><p>Studied South Korea's postwar Miracle of the Han River, industrialization and the global rise of Hallyu at Korea University.</p></div>
+</div>
+</div></section>
+
+<style>
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.pan{position:relative}.touch{display:none}
+@media(pointer:coarse){.mouse{display:none}span.touch{display:inline}p.touch{display:block;text-align:center;margin:12px 0 0}}
+.zoomed{position:relative;border:1px solid var(--line);overflow:hidden}.zoomed img{display:block;width:100%;height:auto}
+#crop{aspect-ratio:1.45;background:url(tiger.jpg) no-repeat;background-size:220% auto;background-position:90% 5%}
+.hl{position:absolute;background:#a8321f33;border:2px solid #a8321f;opacity:0;transition:opacity .25s}
+.line{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:14px 18px;margin-bottom:10px}
+.line[aria-pressed=true]{border-color:var(--seal);box-shadow:inset 4px 0 var(--seal)}
+.line b{display:block;font:600 1.15rem 'Noto Serif KR',serif}.line small{color:var(--soft);display:block}
+@media(max-width:760px){.tg{grid-template-columns:minmax(0,1fr);gap:12px}#ins{position:sticky;top:96px;z-index:2;aspect-ratio:1.45;background:var(--paper)}#ins .pan{width:220%;margin:-14.3% 0 0 -108%}#crop{display:none}}
+@media(max-width:760px) and (max-height:600px){#ins{position:relative;top:0}}
+</style>
+<section id="tiger"><div class="wrap">
+<h2 data-ko="호랑이의 글을 읽다">Read the tiger's inscription</h2>
+<p data-ko="한 줄을 선택하면 그림에서 해당 글자가 표시됩니다.">Choose a line to find it on the painting. The English is an interpretive translation.</p>
+<div class="tg">
+<div class="zoomed" id="ins"><div class="pan"><img src="tiger.jpg" alt="The painting with the selected inscription line highlighted" loading="lazy"></div></div>
+<div>
+<button class="line" aria-pressed="false" data-b="84.6,5,4,16.5;79.3,5,4,5"><b lang="ko-Hant">獰猛磨牙孰敢逢　愁生東海老黃公</b><small lang="ko">영맹마아숙감봉 · 수생동해노황공</small>Fierce, grinding its fangs, who would dare to face it? It would trouble even old Master Huang of the Eastern Sea.<small>Master Huang is a legendary tiger tamer.</small></button>
+<button class="line" aria-pressed="false" data-b="74,5,4.3,16.3;68.5,5,4,4.8"><b lang="ko-Hant">于今跋扈橫行者　誰識人中此類同</b><small lang="ko">우금발호횡행자 · 수식인중차류동</small>Of those who now swagger and run wild, who sees that among people there are some just like this?</button>
+<button class="line" aria-pressed="false" data-b="61.3,8.1,3.6,7.6"><b lang="ko-Hant">甲午南至日</b><small lang="ko">갑오남지일</small>The winter solstice of a <i>gabo</i> year.<small>Possibly 1714 or 1774. The painting was once attributed to Sim Sa-jeong; the artist is now listed as unknown.</small></button>
+<div class="zoomed" id="crop" role="img" aria-label="Close view of the inscription"></div>
+</div></div>
+</div></section>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c,var(--indigo));border-radius:6px;padding:16px 20px;margin-bottom:10px}
+#plist details[data-c=korea]{--c:var(--safflower)}#plist details[data-c='econ korea']{--c:var(--mugwort)}#xlist details{--c:var(--persimmon)}
+summary{cursor:pointer;font:600 1.05rem 'Noto Serif KR',serif}details .tag{font:700 .76rem 'Noto Sans KR',sans-serif;color:var(--gold);display:block}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+</style>
+<section id="projects"><div class="wrap">
+<h2 data-ko="프로젝트">Projects</h2>
+<div class="filters" data-target="#plist">
+<button class="btn" data-f="all" aria-pressed="true" data-ko="전체">All</button><button class="btn" data-f="econ" aria-pressed="false" data-ko="경제">Economics</button><button class="btn" data-f="korea" aria-pressed="false" data-ko="고려대학교">Korea University</button>
+</div>
+<div id="plist">
+<details data-c="econ korea" open><summary><span class="tag">Korea University · Spring 2026 · Solo · English</span>Globalization in the 21st Century</summary><ul><li>Examined South Korea's globalization through the global rise of Hallyu (the Korean Wave), the postwar economic transformation known as the Miracle of the Han River, and rapid industrialization</li><li>Connected cultural exports and industrial development to South Korea's growing influence in the global economy</li></ul></details>
+<details data-c="korea"><summary><span class="tag">Korea University · Spring 2026 · Group · Presented in Korean</span>Cross-Cultural Globalization of Students in Korea</summary><ul><li>Researched international students' perspectives on studying and living in Korea, including cultural exchange, adaptation and motivations for studying abroad</li><li>Prepared and delivered the group presentation in Korean</li></ul></details>
+<details data-c="econ korea"><summary><span class="tag">Korea University · Spring 2026 · Group</span>East Asian Economic Development</summary><ul><li>Analyzed Lao PDR's economy and GDP growth, considering agriculture, natural resources, hydropower and infrastructure</li><li>Examined how trade, foreign investment and regional integration contribute to growth, alongside limited diversification, geographic constraints and public debt</li></ul></details>
+<details data-c="korea"><summary><span class="tag">Korea University · Spring 2026 · Group</span>Our Mother's Futures</summary><p>Co-created a simulated NGO focused on postpartum depression, with a mission centered on awareness, support and maternal well-being.</p></details>
+<details data-c="econ"><summary><span class="tag">GWU · Spring 2025 · Solo</span>Econometrics Empirical Project</summary><p>Cleaned and analyzed survey data, running a regression of U.S. health outcomes on income, insurance, employment, education, age, sex and race.</p><p>Finding: employment was associated with a <b>0.30-point higher health score</b>, after controlling for other factors.</p></details>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2 data-ko="경력">Experience</h2>
+<div class="filters" data-target="#xlist">
+<button class="btn" data-f="all" aria-pressed="true" data-ko="전체">All</button><button class="btn" data-f="lead" aria-pressed="false" data-ko="리더십">Leadership</button><button class="btn" data-f="events" aria-pressed="false" data-ko="행사">Events</button><button class="btn" data-f="service" aria-pressed="false" data-ko="서비스·돌봄">Service &amp; care</button>
+</div>
+<div id="xlist">
+<details data-c="lead events" open><summary><span class="tag">Jun 2026 – Present</span>President, GWU Esports</summary><ul><li>Lead a growing community of 800+ members through tournaments, game nights, food events and social media</li><li>Pursue partnerships with companies and collaborators to expand the club's reach and impact</li><li>Organize fundraising events to finance new equipment and future programming</li></ul></details>
+<details data-c="events service"><summary><span class="tag">Aug 2023 – Dec 2026</span>Events Assistant, The George Washington University</summary><ul><li>Execute 30+ events annually for student organizations, Campus Life and external groups, supporting engagement among about 1,000 students</li><li>Advise organizations by email and phone on event setup and connect students with Mount Vernon Campus resources</li><li>Coordinate day-of logistics with the Student Life team</li></ul></details>
+<details data-c="service lead"><summary><span class="tag">Jul 2024 – Aug 2026</span>Senior Camp Counselor, Lehman College</summary><ul><li>Safeguarded 22 campers during recreational activities in a fun, structured and supportive environment</li><li>Built a collaborative team through consistent communication with counselors and directors</li><li>Kept parents informed about each child's well-being</li></ul></details>
+<details data-c="lead events"><summary><span class="tag">Jan 2025 – Jun 2026</span>Executive of Community, GWU Esports</summary><p>Strengthened the club community by managing events and maintaining its space.</p></details>
+<details data-c="service"><summary><span class="tag">Jun – Aug 2025</span>Retail Associate, CVS Health</summary><p>Assisted customers while keeping the store stocked and well maintained.</p></details>
+</div>
+<div class="cards" style="margin-top:32px">
+<div class="card"><h3 data-ko="학력">Education</h3><p><b>The George Washington University</b><br>B.A. Economics, expected Dec 2027</p><p><b>Benjamin N. Cardozo High School</b><br>Regents Honors, Law Program · Jun 2023</p></div>
+<div class="card"><h3 data-ko="기술과 언어">Skills &amp; languages</h3><div class="chips"><span>Stata</span><span>Excel</span><span>Microsoft Office</span><span>Google Workspace</span><span>Canva</span><span>USI (Ungerboeck)</span><span>WordPress</span><span>Instagram</span></div><p>Korean (intermediate) · Spanish (elementary)</p></div>
+<div class="card"><h3 data-ko="활동">Activities &amp; interests</h3><p>Fencing Club (since Aug 2023), Paws for a Cause GWU (since Aug 2024), Barbell Club, Philippines Cultural Society and Caribbean Student Association (since Sep 2024).</p><p>Events, fencing, esports.</p></div>
+</div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 data-ko="연락하기">Get in touch</h2>
+<p data-ko="워싱턴 D.C.">Washington, DC</p>
+<p><a href="mailto:ethan.n.persaud@gmail.com">ethan.n.persaud@gmail.com</a> <button class="btn" data-copy="ethan.n.persaud@gmail.com">Copy email</button></p>
+</div></section>
+
+<style>
+#sources{font-size:.88rem}#sources .card{margin-bottom:12px;overflow-wrap:anywhere}
+</style>
+<section id="sources"><div class="wrap">
+<h2 data-ko="출처">Sources &amp; citations</h2>
+<div class="card"><b>Painting and image</b><p id="c1">Artist unknown. 용맹한 호랑이 [Fierce tiger; 맹호도, 猛虎圖]. Joseon dynasty. Painting on paper, 96 × 55.1 cm. National Museum of Korea, M번 67. Used under Korea Open Government License (KOGL) Type 1, Attribution; image resized and shown with details magnified. https://www.museum.go.kr/site/main/relic/search/view?relicId=2492</p><button class="btn" data-copy="#c1">Copy citation</button></div>
+<div class="card"><b>Background reading (APA style)</b><p id="c2">Korea Traditional Art Convergence Agency [사단법인 한국전통미술융합진흥원]. (2022, August 23). 호랑이 - 한국 미술에 스며들다 [Tiger: Permeating Korean art]. https://ktaca.or.kr/75/?bmode=view&amp;idx=12654432</p><button class="btn" data-copy="#c2">Copy citation</button></div>
+<p>The inscription's readings and English translation were prepared with AI assistance (Claude).</p>
+</div></section>
+
+<script>
+const $$=s=>[...document.querySelectorAll(s)];
+// magnifier
+const box=document.getElementById('scroll'),lens=document.getElementById('lens'),img=box.querySelector('img');
+const mag=document.getElementById('mag');
+mag.onclick=()=>{const on=mag.getAttribute('aria-pressed')!=='true';mag.setAttribute('aria-pressed',on);box.style.touchAction=on?'none':'';if(!on)lens.style.display='none'};
+function move(e){if(e.pointerType==='touch'&&mag.getAttribute('aria-pressed')!=='true')return;const r=img.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,z=2.8;
+ if(x<0||y<0||x>r.width||y>r.height){lens.style.display='none';return}
+ Object.assign(lens.style,{display:'block',left:Math.max(0,Math.min(r.width-170,x-85))+'px',top:y-(e.pointerType==='touch'?190:85)+'px',backgroundImage:'url(tiger.jpg)',backgroundSize:r.width*z+'px '+r.height*z+'px',backgroundPosition:(85-x*z)+'px '+(85-y*z)+'px'})}
+box.addEventListener('pointermove',move);box.addEventListener('pointerdown',move);
+['pointerleave','pointercancel'].forEach(t=>box.addEventListener(t,()=>lens.style.display='none'));
+// inscription
+const ins=document.getElementById('ins');
+$$('.line').forEach(b=>b.onclick=()=>{$$('.line').forEach(o=>o.setAttribute('aria-pressed',o===b));
+ $$('.hl').forEach(h=>h.remove());
+ b.dataset.b.split(';').forEach(s=>{const[l,t,w,h]=s.split(','),d=document.createElement('div');d.className='hl';d.style.cssText=`left:${l}%;top:${t}%;width:${w}%;height:${h}%;opacity:1`;ins.firstElementChild.append(d)})});
+$$('.line')[0].click();
+// filters
+$$('.filters').forEach(g=>g.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ [...g.children].forEach(o=>o.setAttribute('aria-pressed',o===b));
+ $$(g.dataset.target+' details').forEach(d=>d.hidden=b.dataset.f!=='all'&&!d.dataset.c.split(' ').includes(b.dataset.f))});
+// language
+let ko=false;const L=document.getElementById('lang');
+$$('[data-ko]').forEach(e=>e.dataset.en=e.textContent);
+L.onclick=()=>{ko=!ko;$$('[data-ko]').forEach(e=>{e.textContent=ko?e.dataset.ko:e.dataset.en;e.lang=ko?'ko':'en'});L.textContent=ko?'English':'한국어';L.lang=ko?'en':'ko'};
+// copy
+$$('[data-copy]').forEach(b=>b.onclick=async()=>{const v=b.dataset.copy,el=v[0]==='#'?document.querySelector(v):null,t=el?el.textContent:v,old=b.textContent;
+ try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){if(el){const r=document.createRange();r.selectNodeContents(el);getSelection().removeAllRanges();getSelection().addRange(r)}b.textContent='Select and copy the text'}
+ setTimeout(()=>b.textContent=old,2000)});
+// scroll progress and active link
+const links=$$('nav a[href^="#"]:not(.brand)');
+addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('bar').style.width=100*h.scrollTop/(h.scrollHeight-h.clientHeight||1)+'%';
+ let cur;links.forEach(a=>{if(document.querySelector(a.hash).getBoundingClientRect().top<200)cur=a});links.forEach(a=>a.classList.toggle('on',a===cur))},{passive:true});
+// count up
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$$('[data-n]').forEach(e=>{const n=+e.dataset.n,s=performance.now();(function f(t){const p=Math.min(1,Math.max(0,(t-s)/1200));e.textContent=Math.round(n*p);if(p<1)requestAnimationFrame(f)})(s)});
+</script>
+</body>
+</html>
